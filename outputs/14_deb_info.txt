@@ -1,0 +1,24 @@
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# dpkg-deb -I helloworld_Rayna_Mhanna.deb
+ new Debian package, version 2.0.
+ size 3892 bytes: control archive=432 bytes.
+     316 bytes,     9 lines   *  control
+ Package: helloworld-rayna-mhanna
+ Version: 1.0
+ Section: base
+ Priority: optional
+ Architecture: amd64
+ Maintainer: Rayna Mhanna <rayna989@users.noreply.github.com>
+ Description: A simple Hello World application
+  Prints "Hello, World from Rayna_Mhanna!" to the console.
+  EECE 435L Lab 11 - Rayna Mhanna, AUB ID 202404585.
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# dpkg-deb -c helloworld_Rayna_Mhanna.deb
+drwxr-xr-x root/root         0 2026-12-04 12:25 ./
+drwxr-xr-x root/root         0 2026-12-04 12:25 ./usr/
+drwxr-xr-x root/root         0 2026-12-04 12:25 ./usr/local/
+drwxr-xr-x root/root         0 2026-12-04 12:25 ./usr/local/bin/
+-rwxr-xr-x root/root     15960 2026-12-04 12:25 ./usr/local/bin/helloworld
+drwxr-xr-x root/root         0 2026-12-04 12:25 ./usr/share/
+drwxr-xr-x root/root         0 2026-12-04 12:25 ./usr/share/doc/
+drwxr-xr-x root/root         0 2026-12-04 12:25 ./usr/share/doc/helloworld-rayna-mhanna/
+-rwxr-xr-x root/root      1787 2026-12-04 12:25 ./usr/share/doc/helloworld-rayna-mhanna/README.md
+-rwxr-xr-x root/root      1311 2026-12-04 12:25 ./usr/share/doc/helloworld-rayna-mhanna/user_guide.txt

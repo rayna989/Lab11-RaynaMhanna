@@ -1,0 +1,10 @@
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq gcc libc6-dev dpkg-dev > /dev/null && echo 'gcc and dpkg-dev installed'
+gcc and dpkg-dev installed
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# cat /etc/os-release | head -3
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# gcc --version | head -1
+gcc (Debian 14.2.0-19) 14.2.0
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# dpkg-deb --version | head -1
+Debian 'dpkg-deb' package archive backend version 1.22.22 (amd64).

@@ -1,0 +1,33 @@
+HelloWorld - User Guide
+=======================
+Author: Rayna Mhanna (AUB ID 202404585)
+Version: 1.0
+
+What it does
+------------
+HelloWorld prints the message "Hello, World from Rayna_Mhanna!" to the console.
+
+Windows (installed from helloworld_Rayna_Mhanna.msi)
+----------------------------------------------------
+Install : double-click helloworld_Rayna_Mhanna.msi, or run
+          msiexec /i helloworld_Rayna_Mhanna.msi /qb
+Location: C:\Program Files\HelloWorld_Rayna_Mhanna\helloworld.exe
+          Help files are in C:\Program Files\HelloWorld_Rayna_Mhanna\docs\
+Run     : open a terminal and run
+          "C:\Program Files\HelloWorld_Rayna_Mhanna\helloworld.exe"
+Remove  : Settings > Apps > Installed apps (or Control Panel > Programs and
+          Features) > "HelloWorld Rayna Mhanna" > Uninstall, or run
+          msiexec /x helloworld_Rayna_Mhanna.msi
+
+Debian / Ubuntu (installed from helloworld_Rayna_Mhanna.deb)
+-------------------------------------------------------------
+Install : sudo dpkg -i helloworld_Rayna_Mhanna.deb
+Location: /usr/local/bin/helloworld
+          Help files are in /usr/share/doc/helloworld-rayna-mhanna/
+Run     : helloworld
+Check   : dpkg -l | grep helloworld
+Remove  : sudo dpkg -r helloworld-rayna-mhanna
+
+Expected output
+---------------
+Hello, World from Rayna_Mhanna!

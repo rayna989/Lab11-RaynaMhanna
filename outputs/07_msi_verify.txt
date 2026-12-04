@@ -1,0 +1,15 @@
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> & "C:\Program Files\HelloWorld_Rayna_Mhanna\helloworld.exe"
+Hello, World from Rayna_Mhanna!
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> dir /s /b "C:\Program Files\HelloWorld_Rayna_Mhanna"
+C:\Program Files\HelloWorld_Rayna_Mhanna\docs
+C:\Program Files\HelloWorld_Rayna_Mhanna\helloworld.exe
+C:\Program Files\HelloWorld_Rayna_Mhanna\docs\README.md
+C:\Program Files\HelloWorld_Rayna_Mhanna\docs\user_guide.txt
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> Get-ItemProperty HKLM:\...\Uninstall\* | Where DisplayName -like 'HelloWorld*'
+DisplayName     : HelloWorld Rayna Mhanna
+DisplayVersion  : 1.0.0.0
+Publisher       : Rayna Mhanna
+InstallLocation : 
+Contact         : Rayna Mhanna (AUB ID 202404585)
+Comments        : EECE 435L Lab 11 - Hello World packaged with the WiX Toolset
+InstallDate     : 20261204

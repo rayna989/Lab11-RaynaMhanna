@@ -1,0 +1,4 @@
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# dpkg -b helloworld_Rayna_Mhanna
+dpkg-deb: building package 'helloworld-rayna-mhanna' in 'helloworld_Rayna_Mhanna.deb'.
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# ls -l helloworld_Rayna_Mhanna.deb
+-rw-r--r-- 1 root root 3892 Dec  4 12:25 helloworld_Rayna_Mhanna.deb

@@ -1,0 +1,2 @@
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> msiexec /i helloworld_Rayna_Mhanna.msi /qb
+Installation completed successfully (exit code 0).

@@ -1,0 +1,29 @@
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# mkdir -p helloworld_Rayna_Mhanna/DEBIAN
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# mkdir -p helloworld_Rayna_Mhanna/usr/local/bin
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# mkdir -p helloworld_Rayna_Mhanna/usr/share/doc/helloworld-rayna-mhanna
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# cp helloworld helloworld_Rayna_Mhanna/usr/local/bin/
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# cp README.md user_guide.txt helloworld_Rayna_Mhanna/usr/share/doc/helloworld-rayna-mhanna/
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# cp control helloworld_Rayna_Mhanna/DEBIAN/control
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# cat helloworld_Rayna_Mhanna/DEBIAN/control
+Package: helloworld-rayna-mhanna
+Version: 1.0
+Section: base
+Priority: optional
+Architecture: amd64
+Maintainer: Rayna Mhanna <rayna989@users.noreply.github.com>
+Description: A simple Hello World application
+ Prints "Hello, World from Rayna_Mhanna!" to the console.
+ EECE 435L Lab 11 - Rayna Mhanna, AUB ID 202404585.
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# find helloworld_Rayna_Mhanna | sort
+helloworld_Rayna_Mhanna
+helloworld_Rayna_Mhanna/DEBIAN
+helloworld_Rayna_Mhanna/DEBIAN/control
+helloworld_Rayna_Mhanna/usr
+helloworld_Rayna_Mhanna/usr/local
+helloworld_Rayna_Mhanna/usr/local/bin
+helloworld_Rayna_Mhanna/usr/local/bin/helloworld
+helloworld_Rayna_Mhanna/usr/share
+helloworld_Rayna_Mhanna/usr/share/doc
+helloworld_Rayna_Mhanna/usr/share/doc/helloworld-rayna-mhanna
+helloworld_Rayna_Mhanna/usr/share/doc/helloworld-rayna-mhanna/README.md
+helloworld_Rayna_Mhanna/usr/share/doc/helloworld-rayna-mhanna/user_guide.txt

@@ -1,0 +1,75 @@
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> type packaging\Product.wxs
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Lab 11 - MSI package for HelloWorld (WiX Toolset v3)
+  Author: Rayna Mhanna - AUB ID 202404585
+
+  Build:
+    candle -arch x64 packaging\Product.wxs -out build\Product.wixobj
+    light build\Product.wixobj -out helloworld_Rayna_Mhanna.msi
+-->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+
+  <!-- Product: what appears in Add/Remove Programs. Id="*" = new ProductCode per build;
+       the UpgradeCode stays fixed so newer versions replace older ones. -->
+  <Product Id="*"
+           Name="HelloWorld Rayna Mhanna"
+           Language="1033"
+           Version="1.0.0.0"
+           Manufacturer="Rayna Mhanna"
+           UpgradeCode="5f29889d-3a30-4335-b9f0-6b33ccea1210">
+
+    <!-- Package: the MSI file's own summary information -->
+    <Package InstallerVersion="500"
+             Compressed="yes"
+             InstallScope="perMachine"
+             Platform="x64"
+             Description="Hello World application by Rayna Mhanna"
+             Comments="EECE 435L Lab 11 - AUB ID 202404585"
+             Manufacturer="Rayna Mhanna" />
+
+    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer version of [ProductName] is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <!-- Extra details shown in Programs and Features -->
+    <Property Id="ARPCONTACT" Value="Rayna Mhanna (AUB ID 202404585)" />
+    <Property Id="ARPCOMMENTS" Value="EECE 435L Lab 11 - Hello World packaged with the WiX Toolset" />
+    <Property Id="ARPHELPLINK" Value="https://github.com/rayna989/Lab11-RaynaMhanna" />
+
+    <!-- Directories: where the files go on the target machine
+         C:\Program Files\HelloWorld_Rayna_Mhanna\helloworld.exe
+         C:\Program Files\HelloWorld_Rayna_Mhanna\docs\README.md, user_guide.txt -->
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLFOLDER" Name="HelloWorld_Rayna_Mhanna">
+          <Directory Id="DOCSFOLDER" Name="docs" />
+        </Directory>
+      </Directory>
+    </Directory>
+
+    <!-- Features: what the user installs. Each feature references groups of components. -->
+    <Feature Id="ApplicationFeature" Title="HelloWorld application" Level="1">
+      <ComponentGroupRef Id="ApplicationComponents" />
+    </Feature>
+    <Feature Id="DocumentationFeature" Title="README and user guide" Level="1">
+      <ComponentGroupRef Id="DocumentationComponents" />
+    </Feature>
+
+    <!-- Components: the smallest installable units. Each holds one file (its KeyPath). -->
+    <ComponentGroup Id="ApplicationComponents" Directory="INSTALLFOLDER">
+      <Component Id="HelloWorldExe" Guid="*" Win64="yes">
+        <File Id="HelloWorldExeFile" Source="build\helloworld.exe" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+
+    <ComponentGroup Id="DocumentationComponents" Directory="DOCSFOLDER">
+      <Component Id="ReadmeDoc" Guid="*" Win64="yes">
+        <File Id="ReadmeFile" Source="docs\README.md" KeyPath="yes" />
+      </Component>
+      <Component Id="UserGuideDoc" Guid="*" Win64="yes">
+        <File Id="UserGuideFile" Source="docs\user_guide.txt" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+
+  </Product>
+</Wix>

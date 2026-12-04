@@ -1,0 +1,9 @@
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# ls
+control
+helloworld
+helloworld.c
+README.md
+user_guide.txt
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# gcc -o helloworld helloworld.c
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# ./helloworld
+Hello, World from Rayna_Mhanna!

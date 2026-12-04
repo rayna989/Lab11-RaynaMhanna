@@ -1,0 +1,11 @@
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# dpkg -l | grep helloworld
+ii  helloworld-rayna-mhanna      1.0                         amd64        A simple Hello World application
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# apt list --installed 2>/dev/null | grep helloworld
+helloworld-rayna-mhanna/now 1.0 amd64 [installed,local]
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# which helloworld
+/usr/local/bin/helloworld
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# helloworld
+Hello, World from Rayna_Mhanna!
+root@Raynaspoertatil:~/lab11_Rayna_Mhanna# ls /usr/share/doc/helloworld-rayna-mhanna
+README.md
+user_guide.txt

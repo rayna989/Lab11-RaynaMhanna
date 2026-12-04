@@ -1,0 +1,32 @@
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> powershell -File tools\msi_info.ps1 helloworld_Rayna_Mhanna.msi
+--- Summary information ---
+Title    : Installation Database
+Subject  : Hello World application by Rayna Mhanna
+Author   : Rayna Mhanna
+Comments : EECE 435L Lab 11 - AUB ID 202404585
+Platform : x64;1033
+--- Property table (Property | Value) ---
+UpgradeCode | {5F29889D-3A30-4335-B9F0-6B33CCEA1210}
+ALLUSERS | 1
+ARPCONTACT | Rayna Mhanna (AUB ID 202404585)
+ARPCOMMENTS | EECE 435L Lab 11 - Hello World packaged with the WiX Toolset
+Manufacturer | Rayna Mhanna
+ProductCode | {6ECF6605-FC52-4D07-A055-644C2CB251EA}
+ProductName | HelloWorld Rayna Mhanna
+ProductVersion | 1.0.0.0
+--- Feature table (Feature | Title) ---
+ApplicationFeature | HelloWorld application
+DocumentationFeature | README and user guide
+--- Component table (Component | Directory) ---
+HelloWorldExe | INSTALLFOLDER
+ReadmeDoc | DOCSFOLDER
+UserGuideDoc | DOCSFOLDER
+--- Directory table (Directory | Parent | DefaultDir) ---
+INSTALLFOLDER | ProgramFiles64Folder | wxrgkypq|HelloWorld_Rayna_Mhanna
+DOCSFOLDER | INSTALLFOLDER | docs
+ProgramFiles64Folder | TARGETDIR | .
+TARGETDIR |  | SourceDir
+--- File table (File | FileName | Size) ---
+HelloWorldExeFile | 4bl0wji6.exe|helloworld.exe | 212480
+ReadmeFile | README.md | 1787
+UserGuideFile | 8kctgyfe.txt|user_guide.txt | 1311

@@ -1,0 +1,4 @@
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> cl /EHsc /MT /O2 src\helloworld.cpp /Fe:build\helloworld.exe
+helloworld.cpp
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> build\helloworld.exe
+Hello, World from Rayna_Mhanna!

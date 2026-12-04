@@ -1,0 +1,17 @@
+{
+ "01_win_compile": "Part 2.1 - Compile the Windows app [C++ (MSVC)]",
+ "02_wix_build": "Part 2.2 - Build the MSI with the WiX Toolset (candle + light)",
+ "03_wix_source": "Part 2.2 - WiX source: directories, features and components",
+ "04_msi_metadata": "Part 2.3 - MSI package metadata (read from the .msi database)",
+ "05_msi_install_frames": "Part 2.4 - msiexec /i ... /qb running",
+ "06_msi_install": "Part 2.4 - Install the MSI with msiexec",
+ "07_msi_verify": "Part 2.5 - Run the installed app + Add/Remove Programs entry",
+ "10_deb_setup": "Part 3 - Set up Debian (WSL): install gcc and dpkg-dev",
+ "11_deb_compile": "Part 3.1 - Compile the Linux app with gcc",
+ "12_deb_structure": "Part 3.2 - Package directory structure + control file",
+ "13_deb_build": "Part 3.2 - Build the .deb with dpkg -b",
+ "14_deb_info": "Part 3.2 - Package metadata and contents",
+ "15_deb_install": "Part 3.3 - Install the .deb with dpkg -i",
+ "16_deb_verify": "Part 3.3 - Verify the installed package and run it",
+ "08_programs_and_features": "Part 2.5 - Programs and Features (Control Panel)"
+}

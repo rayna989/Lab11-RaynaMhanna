@@ -1,0 +1,9 @@
+Package: helloworld-rayna-mhanna
+Version: 1.0
+Section: base
+Priority: optional
+Architecture: amd64
+Maintainer: Rayna Mhanna <rayna989@users.noreply.github.com>
+Description: A simple Hello World application
+ Prints "Hello, World from Rayna_Mhanna!" to the console.
+ EECE 435L Lab 11 - Rayna Mhanna, AUB ID 202404585.

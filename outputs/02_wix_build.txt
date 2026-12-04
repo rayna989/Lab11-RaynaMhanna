@@ -1,0 +1,7 @@
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> candle -arch x64 packaging\Product.wxs -out build\Product.wixobj
+Product.wxs
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> light build\Product.wixobj -out helloworld_Rayna_Mhanna.msi
+C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna\packaging\Product.wxs(30) : warning LGHT1076 : ICE61: This product should remove only older versions of itself. The Maximum version is not less than the current product. (1.0.0.0 1.0.0.0)
+PS C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna> dir helloworld_Rayna_Mhanna.msi
+ Directory of C:\Users\rayna\OneDrive\Desktop\Documents\University\Fall 26-27\EECE 435L\lab11_Rayna_Mhanna
+12/04/2026  12:30 PM           139,264 helloworld_Rayna_Mhanna.msi
